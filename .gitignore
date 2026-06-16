@@ -1,0 +1,7 @@
+*.zip
+*.rar
+*.log
+.env
+.env.local
+node_modules/
+vendor/
